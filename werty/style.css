@@ -1,0 +1,14 @@
+.wrapper{
+    width: 800px;
+    height: 500px;
+    border: 5px solid black;
+    display: grid;
+
+    grid-template-columns: repeat(3,2fr) ;
+}
+.card{
+    width: 100px;
+    height: 100px;
+    background-color: rebeccapurple;
+    border: 1px solid black;
+}
